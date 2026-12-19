@@ -1,0 +1,9 @@
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Jenkins local artifacts
+*.log

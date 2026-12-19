@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ed">
+  <title>0040 | Web delivery lab</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="0040 home"><span class="mark">04</span><span>DELIVERY LAB</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#local-server">Local server</a>
+      <a class="nav-cta" href="#start">Get started <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR FIRST DELIVERY PIPELINE</p>
+        <h1>Ship a change.<br><em>See it live.</em></h1>
+        <p class="intro">A hands-on CI/CD starter using Git, Jenkins, and the web server already on your machine.</p>
+        <a class="button button-dark" href="#start">Build the workflow <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="flow-visual" aria-label="Code flows from Git to Jenkins to a local web server">
+        <div class="flow-label">ONE PUSH, THREE STOPS</div>
+        <div class="flow-node"><span class="node-icon git-icon">G</span><span><b>Git</b><small>source</small></span><span class="node-state">01</span></div>
+        <div class="flow-line"><span></span></div>
+        <div class="flow-node"><span class="node-icon jenkins-icon">J</span><span><b>Jenkins</b><small>test + deliver</small></span><span class="node-state">02</span></div>
+        <div class="flow-line"><span></span></div>
+        <div class="flow-node"><span class="node-icon server-icon">↗</span><span><b>Web server</b><small>Apache / Nginx</small></span><span class="node-state">03</span></div>
+        <div class="flow-foot"><span class="live-dot"></span> READY FOR YOUR FIRST PUSH</div>
+      </div>
+      <div class="hero-index">PROJECT 0040 <span>·</span> LOCAL DEVELOPMENT</div>
+    </section>
+
+    <section class="pipeline section-wrap" id="pipeline">
+      <div class="section-heading">
+        <p class="eyebrow">THE DELIVERY LOOP</p>
+        <h2>Small steps, every push.</h2>
+        <p>Each stage catches problems early. Only a passing change on <code>main</code> reaches the web root.</p>
+      </div>
+      <div class="stage-grid">
+        <article class="stage"><span class="stage-number">01</span><h3>Commit</h3><p>Save your changes in Git and push them to the shared repository.</p><span class="stage-tag">GIT</span></article>
+        <article class="stage"><span class="stage-number">02</span><h3>Check</h3><p>Jenkins checks out the commit and verifies the required site files.</p><span class="stage-tag">CONTINUOUS INTEGRATION</span></article>
+        <article class="stage"><span class="stage-number">03</span><h3>Deliver</h3><p>A passing build on <code>main</code> copies the site into Apache or Nginx.</p><span class="stage-tag">CONTINUOUS DELIVERY</span></article>
+      </div>
+    </section>
+
+    <section class="server-band" id="local-server">
+      <div class="server-inner">
+        <div><p class="eyebrow">THE LAST MILE</p><h2>Your server serves.<br>Jenkins delivers.</h2></div>
+        <div class="server-copy"><p>Jenkins copies the built files to a document root. Apache or Nginx serves those files to your browser. The two jobs stay separate, so a deploy does not need to restart the web server.</p><a class="text-link" href="#start">Set up your local URL <span aria-hidden="true">↗</span></a></div>
+        <div class="server-terminal"><div class="terminal-head"><span></span><span></span><span></span><small>LOCAL CHECK</small></div><code><i>GET</i> http://localhost/0040</code><div class="terminal-response"><b>200</b><span> site is responding</span></div></div>
+      </div>
+    </section>
+
+    <section class="start section-wrap" id="start">
+      <div class="start-title"><p class="eyebrow">YOUR FIRST RUN</p><h2>Connect the pieces.</h2><p>Use the project README for the full Windows setup, including Jenkins and server paths.</p></div>
+      <ol class="checklist">
+        <li><span>01</span><div><b>Open this folder in VS Code</b><small>File → Open Folder → Desktop\0040</small></div></li>
+        <li><span>02</span><div><b>Initialize Git and push <code>main</code></b><small>Connect a remote repository in your Git host.</small></div></li>
+        <li><span>03</span><div><b>Create a Jenkins Multibranch Pipeline</b><small>Point it at your repository; Jenkins reads the Jenkinsfile.</small></div></li>
+        <li><span>04</span><div><b>Open the local site</b><small>Visit the URL configured for Apache or Nginx.</small></div></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#top"><span class="mark">04</span><span>DELIVERY LAB</span></a><span>Project 0040 <span class="footer-dot">·</span> Local first, automated next.</span><span id="year"></span></footer>
+</body>
+</html>
